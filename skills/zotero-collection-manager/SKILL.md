@@ -10,6 +10,7 @@ Fetcher → 原始PDF核验 → Analytical Writer → 来源/链接校验
         → Knowledge决策及必要更新 → Dataview Refresh（仅需要时）→ Process Log
 ```
 
+- 按 `research-vault-ingest-orchestrator` 的“论文归类与笔记落点”执行。集合或多篇任务开始时记录本机本地日期，并把批次日期随进度保存。新笔记默认写入各自的 `<主目录>/YYYY-MM-DD/`，同日复用，续跑沿用原批次日期。用户指定最终落点时优先照办，已有笔记原位更新。把含日期的实际路径交给写作、知识维护与校验步骤。
 - 以父条目`zotero_key`为主键；先读日志，默认仅处理指定Collection、单篇或小批量。
 - 正式MinerU全文已从普通流程删除。不得自动安装MinerU、调用转换API、补全文或重跑全库。
 - 已有原PDF精读笔记时先复用，必要时定向修复。空`fulltext_path`是正常状态，不是待补任务。
